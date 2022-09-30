@@ -27,5 +27,6 @@ To edit the wiki pages and contribute to the current space content:
 
 ### Procedures for creating a new repository
  * [Splitting a subfolder out into a new repository](https://help.github.com/en/articles/splitting-a-subfolder-out-into-a-new-repository)
+   * This guide assumes you have [`filter-repo` command for `git` installed](https://github.com/newren/git-filter-repo/blob/main/INSTALL.md).
  * [[Encrypting credential files for Travis|Encrypting-credential-files-for-Travis]]
 
