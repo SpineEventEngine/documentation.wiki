@@ -33,10 +33,9 @@ Where `PRODUCT` is `IntelliJIdea` or `IdeaIC`, `VERSION` is IntelliJ IDEA versio
 
 ## Live Templates
 
-The templates are available for the repeated patterns. To install the template group:
-1. Copy the provided [`spine.xml`](https://drive.google.com/a/teamdev.com/file/d/0B562RqcmJm7OeEl6ZnAzZmRuaVk/view?usp=sharing) file to the IntelliJ IDEA settings folder. See more on that in [Sharing Live Templates](https://www.jetbrains.com/help/idea/sharing-live-templates.html).
-2. Restart IntelliJ IDEA and make sure the settings screen looks the following way:
-![IDEA `spine` group](https://camo.githubusercontent.com/92f49085a9d30e5ea56b78f383b891b9d15e4d31/68747470733a2f2f646f63732e676f6f676c652e636f6d2f75633f69643d30423536325271636d4a6d374f646c4677563139754e464a4d4d4863)
+The templates are available for the repeated patterns. They are located in `config` repository under `.idea/live-templates` directory.
+They are not picked up by IDEA automatically and should be installed manually. Follow the instruction left in `README.md` file along 
+with the templates.
 
 ## Automatic configuration updates
 
