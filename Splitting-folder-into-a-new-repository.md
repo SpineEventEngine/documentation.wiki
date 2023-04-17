@@ -29,3 +29,11 @@ Chances are that you wouldn't have an origin at all to set its URL. So we add in
 GitHub [cannot publish an artifact with the same ID into another repository](https://github.com/orgs/community/discussions/26328).
 Before you start publishing artifacts from the new repository, please make sure you deleted older published versions from GitHub Packages.
 
+## Linking Codecov to the new repository
+Please make sure that new repository is [added to Codecov](https://app.codecov.io/gh).
+
+## Update `README.md`
+ * Please describe the purpose of this repository. 
+ * Add appropriate badges for the CI status, the license, and Codecov.
+ * Please also provide usage instructions for adding the artifact(s) of the new repository to a Gradle project.
+
