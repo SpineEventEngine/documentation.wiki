@@ -26,7 +26,7 @@ To edit the wiki pages and contribute to the current space content:
 2. Install [GitHub TOC User Script](http://spine3.org/gmscripts/add-toc.user.js). 
 
 ### Procedures for creating a new repository
- * [Splitting a subfolder out into a new repository](https://help.github.com/en/articles/splitting-a-subfolder-out-into-a-new-repository)
-   * This guide assumes you have [`filter-repo` command for `git` installed](https://github.com/newren/git-filter-repo/blob/main/INSTALL.md).
+ * [[Splitting a subfolder out into a new repository|Splitting-folder-into-a-new-repository]]
+
  * [[Encrypting credential files for Travis|Encrypting-credential-files-for-Travis]]
 
