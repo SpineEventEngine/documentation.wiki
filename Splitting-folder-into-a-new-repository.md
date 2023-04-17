@@ -29,6 +29,10 @@ Chances are that you wouldn't have an origin at all to set its URL. So we add in
 ```bash
 git submodule add https://github.com/SpineEventEngine/config.git
 ```
+Then:
+```bash
+./config/pull
+```
 
 ## Overcoming 422 Unprocessable Entity issue
 GitHub [cannot publish an artifact with the same ID into another repository](https://github.com/orgs/community/discussions/26328).
