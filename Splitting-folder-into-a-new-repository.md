@@ -9,7 +9,7 @@ Here are a couple of adjustments.
 ### Cloning the repository
 It is more convenient to clone a copy of existing repo into a new directory, having the dot at the end of the command:
 ```bash
-$ git clone https://github.com/USERNAME/REPOSITORY-NAME .
+git clone https://github.com/USERNAME/REPOSITORY-NAME .
 ```
 This way you wouldn't have a nested directory with the repo code under the current one.
 
@@ -24,6 +24,11 @@ you may need to run the following command
 git remote origin add https://github.com/USERNAME/NEW-REPOSITORY-NAME.git
 ```
 Chances are that you wouldn't have an origin at all to set its URL. So we add instead.
+
+## Add `config` as a Git submodule
+```bash
+git submodule add https://github.com/SpineEventEngine/config.git
+```
 
 ## Overcoming 422 Unprocessable Entity issue
 GitHub [cannot publish an artifact with the same ID into another repository](https://github.com/orgs/community/discussions/26328).
