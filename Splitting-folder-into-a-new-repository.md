@@ -21,7 +21,7 @@ git remote set-url origin https://github.com/USERNAME/NEW-REPOSITORY-NAME.git
 you may need to run the following command
 
 ```bash
-git remote origin add https://github.com/USERNAME/NEW-REPOSITORY-NAME.git
+git remote add origin https://github.com/USERNAME/NEW-REPOSITORY-NAME.git
 ```
 Chances are that you wouldn't have an origin at all to set its URL. So we add instead.
 
