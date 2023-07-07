@@ -1,3 +1,12 @@
+<br>
+
+> This page is kept for the historical reasons.<br> 
+> We no longer use Travis.<br> 
+> The builds are performed using GitHub Actions.
+
+
+***
+
 This page is step by step instructions made after [Travis documentation](https://docs.travis-ci.com/user/encrypting-files/) for using encrypting files in builds.
 
 # Step 1. Update tools
