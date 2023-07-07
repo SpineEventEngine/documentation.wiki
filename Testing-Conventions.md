@@ -12,4 +12,4 @@ Kotlin is the preferred language for new tests because it provides more concise 
 
 [Kotest](https://kotest.io/) provides the [assertions library](https://kotest.io/docs/assertions/assertions.html) with infix assertion functions which make the code much more readable. This is the preferred way of writing assertions in Kotlin code.
 
-For the Java code we use [Google Truth](https://truth.dev/).
+For tests in Java we use [Google Truth](https://truth.dev/).
