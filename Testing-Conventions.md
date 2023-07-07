@@ -8,7 +8,7 @@ Integration test classes should have the `IgTest` suffix, where `Ig` stands for 
 
 ## Preferred languages and frameworks
 
-Kotlin is the preferred language for new tests because it provides more concise syntax (e.g. via backticked names).
+Kotlin is the preferred language for new tests because it provides more concise syntax (e.g. via backticked function names).
 
 [Kotest](https://kotest.io/) provides the [assertions library](https://kotest.io/docs/assertions/assertions.html) with infix assertion functions which make the code much more readable. This is the preferred way of writing assertions in Kotlin code.
 
