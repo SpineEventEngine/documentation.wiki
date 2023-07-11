@@ -1,6 +1,19 @@
+Versions of Spine SDK artifacts are labeled according to [Semantic Versioning](https://semver.org/) specification with the extensions described below.
+
+## SNAPSHOT versions
+The code under active development is versioned using the following format:
+
+```
+MAJOR.MINOR.PATCH-SNAPSHOT.NUMBER
+```
+
+where `NUMBER` is a number of a snapshot version incremented in each pull request. An increment is usually +1, but could be a rounding up to the next dozen to signify big code changes. Rounding increment should be used when the changes are breaking.
+
+The update of a snapshot version is checked by `io.spine.internal.gradle.publish.CheckVersionIncrement` Gradle task, source of which could be found under `buildSrc` directory of a Spine SDK subproject.
+
 ## Release versions
 
-The framework is released using minor version number (e.g. `1.5.0`).
+The Spine SDK is released using minor version number (e.g. `1.5.0`).
 
 Each feature or a significant issue fix **must** lead to the second-minor version bump.
 
