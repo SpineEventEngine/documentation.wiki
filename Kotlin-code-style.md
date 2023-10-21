@@ -1,15 +1,18 @@
 Kotlin code of Spine SDK follows the [standard conventions](https://kotlinlang.org/docs/coding-conventions.html) with the extensions and modifications described below.
 
-## Property names for constants
+## Property names 
+
+### For constants
 
 Kotlin [conventions for property names](https://kotlinlang.org/docs/coding-conventions.html#property-names) encourage using [`SCREAMING_SNAKE_CASE`](https://en.wikipedia.org/wiki/Snake_case) for constant properties. 
 
 Unlike in Kotlin conventions, we prefer `lowercaseCamelCase` for naming such properties for two reasons:
 
-### 1. Better readability
-Compare `"$group:$infix-fat-cli:$version"` and `"$GROUP:$INFIX-fat-cli:$VERSION"`. Uppercase constants attract more attention than real interesting text around them.
+#### 1. Better readability
+Compare `"$group:$infix-fat-cli:$version"` and `"$GROUP:$INFIX-fat-cli:$VERSION"`. 
+Uppercase constants attract more attention than real interesting text around them.
 
-### 2. Flexibility to changes
+#### 2. Flexibility to changes
 This is more important than №1 above.
 
 Suppose you have a dependency defined via constant that end up with interpolated string such as `"$GROUP:$INFIX-fat-cli:$VERSION"`.
@@ -19,7 +22,7 @@ After some time, you figure out that the version to be used depends on some cond
 
 A slight extension of logic resulted in a cascade of changes.
 
-## Property names for dependency objects
+### For dependency objects
 
 Instead of [Gradle version catalogs](https://docs.gradle.org/current/userguide/platforms.html#sub:version-catalog) we declare dependencies as Kotlin objects. 
 
