@@ -6,7 +6,7 @@ Kotlin code of Spine SDK follows the [standard conventions](https://kotlinlang.o
 
 Kotlin [conventions for property names](https://kotlinlang.org/docs/coding-conventions.html#property-names) encourage using [`SCREAMING_SNAKE_CASE`](https://en.wikipedia.org/wiki/Snake_case) for constant properties. 
 
-Unlike in Kotlin conventions, we prefer `lowercaseCamelCase` for naming such properties for two reasons:
+Unlike in Kotlin conventions, we _prefer_ `lowercaseCamelCase` for naming such properties for two reasons:
 
 #### 1. Better readability
 Compare `"$group:$infix-fat-cli:$version"` and `"$GROUP:$INFIX-fat-cli:$VERSION"`. 
