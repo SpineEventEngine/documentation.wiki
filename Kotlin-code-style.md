@@ -22,6 +22,30 @@ After some time, you figure out that the version to be used depends on some cond
 
 A slight extension of logic resulted in a cascade of changes.
 
+### 3. Consistency
+Consider this code:
+
+```kotlin
+public object ProtoData {
+    private const val VERSION: String = "1.0.1"
+    public const val GROUP: String = "io.spine.protodata"
+    internal const val INFIX: String = "protodata"
+    //...
+    public const val COORDINATES: String = "$GROUP:$INFIX-cli:$VERSION"
+}
+
+public data class ProtocPluginArtifact {
+    private const val VERSION: String = "1.0.2"
+    public val coordinates: String = "${ProtoData.GROUP}:${ProtoData.INFIX}-protoc:$VERSION:exe@jar"
+}
+```
+
+The `ProtoData.COORDINATES` property is a constant, while `ProtocPluginArtifact.coordinates` is not because. It could not be declared as `const val` because interpolated from constant (!) properties of another object, `ProtoData`. 
+
+In order to reduce the mental load on remembering if a property is a real constant or not, we relaxed the constant value name rule. 
+
+It is still make sense to follow the `SCREAMING_CASE` rule for cases related to performance optimization.
+
 ### For dependency objects
 
 Instead of [Gradle version catalogs](https://docs.gradle.org/current/userguide/platforms.html#sub:version-catalog) we declare dependencies as Kotlin objects. 
