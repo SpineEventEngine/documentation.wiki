@@ -8,13 +8,13 @@ Here's an example of the test suite code layout:
 
 ```kotlin
 @DisplayName("`Conventions` should")
-inner class ConventionsSpec {
+internal class ConventionsSpec {
     //...
 }
 ```
 Please note the following details about the above example:
-  * `@DisplayName` is used with the backticked name of the test subject.
-  * The test suite class is declared using `inner` access modifier.
+  * `@DisplayName` is used with the back-ticked name of the test subject.
+  * The test suite class is declared using `internal` access modifier.
 
 The source code file for the test suite should be named after the class: `ConventionsSpec.kt`.
 
