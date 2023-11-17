@@ -1,25 +1,28 @@
 Kotlin code of Spine SDK follows the [standard conventions](https://kotlinlang.org/docs/coding-conventions.html) with the extensions and modifications described below.
 
-## Property names 
-
-### For constants
+## Property names for constants
 
 Kotlin [conventions for property names](https://kotlinlang.org/docs/coding-conventions.html#property-names) encourage using [`SCREAMING_SNAKE_CASE`](https://en.wikipedia.org/wiki/Snake_case) for constant properties. 
 
 Unlike in Kotlin conventions, we _prefer_ `lowerCamelCase` for naming such properties for the following reasons.
 
-#### 1. Better readability
+### 1. Better readability
 Compare `"$group:$infix-fat-cli:$version"` and `"$GROUP:$INFIX-fat-cli:$VERSION"`. 
 
-Uppercase constants usually attract more attention than real interesting text around them. There's no need to `SCREAM` about them `ALL_THE_TIME`.
+Uppercase constants usually attract more attention than real interesting text around them.
+<br>There's no need to `SCREAM` about them `ALL_THE_TIME`.
 
-#### 2. Flexibility to changes
+### 2. Flexibility to changes
 This is more important than №1 above.
 
 Suppose you have a dependency defined via constant that end up with interpolated string such as `"$GROUP:$INFIX-fat-cli:$VERSION"`.
-The dependency is used in several modules of your project. 
+<br>The dependency is used in several modules of your project. 
 
-After some time, you figure out that the version to be used depends on some condition. So `VERSION` is no longer a `const val` but simply `val`. So, by standard convention, you now need to rename it. In turn, the constant which previously defined the dependency is also no longer a constant because its value is interpolated from non-constant. Now this property also has to be renamed. A slight extension of logic resulted in a cascade of changes.
+After some time, you figure out that the version to be used depends on some condition.
+<br>So `VERSION` is no longer a `const val` but simply `val`.
+<br>So, by standard convention, you now need to rename it.
+<br>In turn, the constant which previously defined the dependency is also no longer a constant because its value is interpolated from non-constant.
+<br>Now this property also has to be renamed. A slight extension of logic resulted in a cascade of changes.
 
 If we do not `SCREAM` about constants, we hide the implementation details (at this micro level), making our code is less "fragile".
 
@@ -41,17 +44,33 @@ public data class ProtocPluginArtifact {
 }
 ```
 
-The `ProtoData.COORDINATES` property is a constant, while `ProtocPluginArtifact.coordinates` is not because. It could not be declared as `const val` because interpolated from constant (!) properties of another object, `ProtoData`. 
+The `ProtoData.COORDINATES` property is a constant, while `ProtocPluginArtifact.coordinates` is not because.
+<br>It could not be declared as `const val` because interpolated from constant (!) properties of another object, `ProtoData`. 
 
 In order to reduce the mental load on remembering if a property is a real constant or not, we relaxed the constant value name rule. 
 
 It is still make sense to follow the `SCREAMING_CASE` rule for cases related to performance optimization.
 
-### For dependency objects
+## Property names for dependency objects
 
 Instead of [Gradle version catalogs](https://docs.gradle.org/current/userguide/platforms.html#sub:version-catalog) we declare dependencies as Kotlin objects. 
 
 > See the `io.spine.internal.dependency` package  under `buildSrc` of a Spine SDK subproject for details.
 
 Versions and Maven coordinates of dependencies are defined using `lowerCamelCase`.
+
+## Extension functions and properties
+Kotlin provides a powerful way of [teaching existing code new tricks](https://kotlinlang.org/docs/extensions.html).
+<br>Here are basic principles regarding extensions to follow in our code:
+
+1. **Make extensions `internal` or even `private`** if you are not sure they are going to be popular outside of the module you work on.
+   <br>We can always promote it later.
+   <br>We do not want to introduce much of naïve extension noise.
+
+2. **If your extensions are really `public`, gather them in separate files.**
+   <br>They are easier to find this way.
+
+3. **Name the public extension files after this pattern: `<TypeOrTypes>Exts.kt`**.
+  <br>For example, `FileTypesExts.kt`, `CharSequenceExts.kt`.
+  <br>The `Exts` stands for `Extensions`, but is shorter, easier to read and type, and almost equally understood.
 
