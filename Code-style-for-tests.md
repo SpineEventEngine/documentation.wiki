@@ -27,3 +27,17 @@ If we have a test suite in Kotlin, but also want to test Java-specific API, the 
 ### Naming integration tests
 
 Test suite classes (and hence files) should be named after the following pattern: `<Subject>IgTest`, where `Ig` stands for "**I**nte**g**ration".
+
+## Naming and formatting for nested test classes
+For the nested classes prefer backicked names over `@DisplayName` annotations.
+
+When using backticked names please put them on a new line, like this:
+
+```kotlin
+    @Nested inner class
+    `to obtain custom error message when validating on runtime if` {
+       //...
+    }
+```
+
+This layout makes it easier to see what the `inner class` is about.
