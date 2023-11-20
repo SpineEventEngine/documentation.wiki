@@ -29,7 +29,7 @@ If we have a test suite in Kotlin, but also want to test Java-specific API, the 
 Test suite classes (and hence files) should be named after the following pattern: `<Subject>IgTest`, where `Ig` stands for "**I**nte**g**ration".
 
 ## Nested test classes
-For the nested classes prefer backicked names over `@DisplayName` annotations.
+For the nested classes prefer backticked names over `@DisplayName` annotations.
 
 When using backticked names please put them on a new line, like this:
 
