@@ -4,11 +4,19 @@
 
 Tests already written in Java are gradually migrated to Kotlin.
 
-We do use Java for tests when we need to test Java-specific API.
+For running tests we use JUnit5
 
-## Naming a test suite class
+We do use Java for tests when we need to test Java-specific API. For tests in Java we use [Google Truth](https://truth.dev/).
 
-Please use the pattern `<SubjectClassName>Spec`. We use the `Spec` suffix to highlight the fact that tests are _real_ and actionable specification of the code.
+## Naming test suite classes
+
+### Unit tests
+Please use the pattern `<SubjectClassName>Spec`. We use the `Spec` suffix to highlight the fact that tests are _real_ and actionable specification of the code. For example:
+ * `MethodPatternSpec`
+ * `PipelineSpec`.
+
+### Integration tests
+Integration test classes should have the `IgTest` suffix, where `Ig` stands for "Integration". For example, if a tests runs code generation for rejection types, it should be named as `RejectionCodegenIgTest`.
 
 ## Make the test suite class `internal`
 If it's not an abstract base to be used from other modules, do make the test suite class `internal`.
@@ -34,7 +42,7 @@ internal class MyClassSpec {
 
 ## Use special wrapping for nested classes
 
-Do you backicked names for nested classes with the following wrapping:
+Do use backticked names for nested classes with the following wrapping:
 
 ```kotlin
 @DisplayName("`Type` extensions should")
@@ -49,3 +57,7 @@ internal class TypeExtsSpec {
 This way it's easier to read the goal of the nested class when scanning the code from top to bottom.
 
 Start the text of the name with a capital letter to help distinguish nested classes from test functions in the list of test results.
+
+## Do you test fixtures
+You are encouraged to use [Gradle Test Fixtures plugin](https://docs.gradle.org/current/userguide/java_testing.html#sec:java_test_fixtures). 
+It helps separating test as specifications from stub classes.
