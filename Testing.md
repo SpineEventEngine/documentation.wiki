@@ -21,6 +21,11 @@ Please use the pattern `<SubjectClassName>Spec`. We use the `Spec` suffix to hig
  * `MethodPatternSpec`
  * `PipelineSpec`.
 
+### Tests for Java API
+If we have a test suite in Kotlin, but also want to test Java-specific API, the test suite class should be named after the pattern: `<TestSubject>JavaSpec`.
+
+  > This way both Kotlin and Java classes come next to each other in alphabetical sorting.
+
 ### Integration tests
 Integration test classes should have the `IgTest` suffix, where `Ig` stands for "Integration". For example, if a tests runs code generation for rejection types, it should be named as `RejectionCodegenIgTest`.
 
@@ -48,7 +53,9 @@ internal class MyClassSpec {
 
 ## Use special wrapping for nested classes
 
-Do use backticked names for nested classes with the following wrapping:
+For the nested classes prefer backticked names over `@DisplayName` annotations.
+
+When using backticked names please put them on a new line, like this:
 
 ```kotlin
 @DisplayName("`Type` extensions should")
