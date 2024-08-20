@@ -72,7 +72,9 @@ We have to do it like this:
 
 Please note an empty line between the section of generic parameters and parameters and properties passed to a constructor.
 
-Start description with a capital letter as for a sentence. You may find contrary examples in Kotlin code or even in KDoc examples, but it's not the way it is supposed to be if you look at the rendered documentation. These descriptions come as separate blocks of texts and are presented as sentences, not fragments.
+Start description **with a capital letter**, as for a sentence. You may find contrary examples in Kotlin code or even in KDoc examples, but it's not the way it is supposed to be if you look at the rendered documentation. These descriptions come as separate blocks of texts and are presented as sentences, not fragments as in Javadoc.
+
+Also, a capital letter separates the description text better and gives you more freedom of writing as an author.
 
 
 
