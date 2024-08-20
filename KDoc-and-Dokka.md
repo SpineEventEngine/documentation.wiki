@@ -2,16 +2,6 @@ This page describes only documentation aspects of programming in Kotlin. For gen
 
 Please use these [guidelines for Android developers](https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/docs/kdoc_guidelines.md) as general rules. Recommendations and requirements specific to Spine SDK are described below.
 
-***
-
-**Table of contents**
-
- * [Dokka in multi-project](#dokka-in-multi-module-projects)
- * [Documenting a type](#documenting-a-type)
- * [Layout of descriptions](#layout-of-descriptions)
-
-***
-
 ## Dokka in multi-module projects
 
 Dokka [works differently](https://kotlinlang.org/docs/dokka-get-started.html) in single- and multi-module projects. 
