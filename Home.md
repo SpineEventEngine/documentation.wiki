@@ -26,4 +26,4 @@ To edit the wiki pages and contribute to the current space content:
 2. Install [GitHub TOC User Script](http://spine3.org/gmscripts/add-toc.user.js). 
 
 ### Procedures for creating a new repository
- * [[Splitting a subfolder out into a new repository|Splitting-folder-into-a-new-repository]]
+ * [[Turning a module into a repository|Turning-a-module-into-a-repository]]
