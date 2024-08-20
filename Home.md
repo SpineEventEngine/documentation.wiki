@@ -16,8 +16,8 @@ This wiki space provides some information which you may find useful when contrib
 * [[Kotlin code style|Kotlin-code-style]]
 * [[Java code style|Java-Code-Style]]
 * [[Javadoc|Javadoc]]
+* [[Testing|Testing]]
 * [[Validating Builders|Validating-Builders]]
-* [[Encrypting credential files for Travis|Encrypting-credential-files-for-Travis]]
 
 ### Editing wiki pages
 To edit the wiki pages and contribute to the current space content: 
