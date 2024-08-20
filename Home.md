@@ -27,6 +27,3 @@ To edit the wiki pages and contribute to the current space content:
 
 ### Procedures for creating a new repository
  * [[Splitting a subfolder out into a new repository|Splitting-folder-into-a-new-repository]]
-
- * [[Encrypting credential files for Travis|Encrypting-credential-files-for-Travis]]
-
