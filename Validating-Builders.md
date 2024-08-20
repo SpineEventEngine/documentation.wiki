@@ -1,9 +1,5 @@
-**Table of contents**
-
-* [Concepts](#concepts)
-* [Configuration](#configuration)
-* [Artifacts](#artifacts)
-* [Example](#example)
+> [!WARNING]  
+> This page refers to features of Spine v1.9.*. Validating builders work differently in Spine v2.0.*
 
 ***
 
