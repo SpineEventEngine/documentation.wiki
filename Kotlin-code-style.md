@@ -51,12 +51,21 @@ In order to reduce the mental load on remembering if a property is a real consta
 
 It is still make sense to follow the `SCREAMING_CASE` rule for cases related to performance optimization.
 
-## Property names for dependency objects
+## Dependency objects
 
 Instead of [Gradle version catalogs](https://docs.gradle.org/current/userguide/platforms.html#sub:version-catalog) we declare dependencies as Kotlin objects. 
 
+### The reasoning behind this approach and our plans
+
+We started using dependency objects in order to avoid string-based mess when when wording with dependencies. 
+Then Version catalog feature appeared in Gradle, and were in incubation state for some time.
+Gradle started [promoting this feature more](https://blog.gradle.org/best-practices-naming-version-catalog-entries) recently. 
+
+Assuming the amount of planned work for the production code of Spine SDK, we don't see much benefits in migrating to Gradle Version Catalogs in the near future. Still, it should be done to reduce the cognitive load on new developers of the SDK.
+
 > See the `io.spine.internal.dependency` package  under `buildSrc` of a Spine SDK subproject for details.
 
+### Naming properties of dependency objects
 Versions and Maven coordinates of dependencies are defined using `lowerCamelCase`.
 
 ## Extension functions and properties
