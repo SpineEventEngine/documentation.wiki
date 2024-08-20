@@ -11,7 +11,6 @@ This wiki space provides some information which you may find useful when contrib
 * [[Publishing|Publishing]]
 * [[Build artifacts|Build-Artifacts]]
 * [[Using Gradle|Using-Gradle]]
-* [[Gradle Code Style|Gradle-Code-Style]]
 * [[Protobuf code style|Protobuf-Code-Style]]
 * [[Kotlin code style|Kotlin-code-style]]
 * [[Java code style|Java-Code-Style]]
