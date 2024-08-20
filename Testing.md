@@ -4,9 +4,15 @@
 
 Tests already written in Java are gradually migrated to Kotlin.
 
-For running tests we use JUnit5
-
 We do use Java for tests when we need to test Java-specific API. For tests in Java we use [Google Truth](https://truth.dev/).
+
+## Test framework
+
+For running tests we use [JUnit 5](https://docs.gradle.org/current/userguide/java_testing.html#using_junit5). 
+
+We don't see significant benefit in migrating to [Kotest Framework](https://kotest.io/docs/framework/framework.html), while we have loads of work for improving Spine SDK.
+
+If you do need Kotest as the framework, please weight out its benefits with the burden of having two testing frameworks in the Spine family of projects.
 
 ## Naming test suite classes
 
