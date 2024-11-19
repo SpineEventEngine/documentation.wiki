@@ -26,7 +26,7 @@ We use [Google Style](https://google.github.io/styleguide/javaguide.html) conven
 
 ## Javadocs
 
-See [Javadoc](https://github.com/SpineEventEngine/core-java/wiki/Javadoc) page for details.
+See [Javadoc](https://github.com/SpineEventEngine/documentation/wiki/Javadoc) page for details.
 
 ## Wrapping 
 
