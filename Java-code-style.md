@@ -177,3 +177,17 @@ Use such comment separators if you need to split a class into sections:
 
 Such comments are not collapsed in the IDE, so you can collapse all code blocks in the class and still see the comment separators, which is quite convenient.  
 Typically, the comment separators are useful in big test classes. We recommend to perform some refactoring instead of splitting a big production class into sections.
+
+## Formatting `String` literals
+
+### Concatenated strings
+
+When concatenating a long string, start each continuation line with a space character:
+
+```java
+String text = "This is an important error message." +
+        " Here are some details regarding what happened." +
+        " See the documentation for more information.";
+```
+
+It's easier to spot and understand as a continuation. Oftentimes, people miss a space character in concatenated messages. With the starting space, it happens less often.
