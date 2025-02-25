@@ -20,7 +20,7 @@ We use [Google Style](https://google.github.io/styleguide/javaguide.html) conven
 	* [Do not use deprecated org.mockito.Matchers](#do-not-use-deprecated-orgmockitomatchers)
 * [Suppress unchecked warnings using annotation](#suppress-unchecked-warnings-using-annotation)
 * [Comment separators for sections of the class](#comment-separators-for-sections-of-the-class)
-
+* [Formatting `String` literal](#formatting-string-literals)
 
 ***
 
