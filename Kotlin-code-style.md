@@ -83,3 +83,16 @@ Kotlin provides a powerful way of [teaching existing code new tricks](https://ko
   <br>For example, `FileTypesExts.kt`, `CharSequenceExts.kt`.
   <br>The `Exts` stands for `Extensions`, but is shorter, easier to read and type, and almost equally understood.
 
+## Formatting `String` literals
+
+### Concatenated strings
+
+When concatenating a long string, start each continuation line with a space character:
+
+```kotlin
+const val text = "This is an important error message." +
+        " Here are some details regarding what happened." +
+        " See the documentation for more information."
+```
+
+It's easier to spot and understand as a continuation. Oftentimes, people miss a space character in concatenated messages. With the starting space, it happens less often.
