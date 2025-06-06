@@ -2,20 +2,23 @@ Welcome to the Spine Committer documentation!
 
 This wiki space provides some information which you may find useful when contributing to the framework development.
 
-**Table of contents**
+### Table of contents
 * [[Shared configuration|Shared-configuration]]
 * [[IntelliJ IDEA configuration|IntelliJ-IDEA-configuration]]
 * [[Branching|Branching]]
 * [[Pull Requests|Pull-Requests]]
 * [[Versioning|Versioning]]
-* [[Publishing|Publishing]]
-* [[Build artifacts|Build-Artifacts]]
-* [[Using Gradle|Using-Gradle]]
+* [[Packages and Maven artifacts|Packages-and-Maven-artifacts]]
 * [[Protobuf code style|Protobuf-Code-Style]]
 * [[Kotlin code style|Kotlin-code-style]]
 * [[Java code style|Java-Code-Style]]
 * [[Javadoc|Javadoc]]
 * [[Testing|Testing]]
+* [[Publishing|Publishing]]
+* [[Build artifacts|Build-Artifacts]]
+* [[Using Gradle|Using-Gradle]]
+
+### v1.9.x documentation
 * [[Validating Builders|Validating-Builders]]
 
 ### Editing wiki pages
