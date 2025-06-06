@@ -17,7 +17,7 @@ As Spine is an SDK, its subproject may offer two kinds of the artifacts:
    >
    > This is the "production" code for writing tests which is going to be used as a `testImplementation` or `testFixturesImplementation` dependency in end user tests.
 
-   For example, the Spine Logging Library offers the Testlib artifact which helps in testing logging in the Production code.
+   For example, the Spine Logging Library offers the Testlib artifact which helps in testing logging in the Production code. As such, this is also a tools artifact.
 
 ## The rules of dependencies
 
