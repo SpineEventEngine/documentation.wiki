@@ -34,7 +34,7 @@ In order to highlight this separation, we have the following conventions:
 
  * **Production codey** goes as a sub-package under `io.spine`.
    
-   For example, a User Management Library would have the package `io.spine.users`.
+   For example, the User Management Library would have the package `io.spine.users`.
 
  * **The code of tools** goes as a sub-package under `io.spine.tools`.
    
