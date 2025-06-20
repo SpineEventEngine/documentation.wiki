@@ -9,13 +9,16 @@ You need to have a really good reason to check-in your code into VCS with TODO c
 The following pattern should be used for TODO comments:
 
 ```kotlin
-// TODO:<date>:<contributor>: <comment_text>
+// TODO:$date:$contributor: $comment
 ```
 
 Where:
-  * <date> — is the local date in ISO 8601 ‘extended’ format.
-  * `<contributor>` is the person or agent who left the comment. This is NOT for whom the comment is addressed.
-We assume that comments are addressed to the whole development team.
+  * `$date` — is the local date in ISO 8601 ‘extended’ format.
+
+  * `$contributor` — is the person or agent who left the comment.
+
+    This is NOT for whom the comment is addressed.
+    We assume that comments are addressed to the whole development team.
 
 Please notice the **space character after the last colon**. This space character is needed for reader's convenience.
 
@@ -38,23 +41,6 @@ If your TODO comment refers to an event in the future be sure to specify the mom
  1. By giving a date: `Fix this logic by February 1, 2032.`, or 
  2. By specifying event conditions: `Remove this code after we migrate to new protocol V3.`
 
-## Grep commands related to TODO comments
-
- * Sorting all TODOs by date: 
-   ```bash
-   grep -R TODO: * | sort
-   ```
-
- * Building a list of TODO owners:
-  ```bash
-  grep -oRE "TODO:[^:]+:([^:]+)" * | sed -e "s/^.*://" | sort | uniq -c
-  ```
-
- * This grep command will catch most ill-formed TODOs: 
-  ```bash
-  grep -iRE "todo|fixme|bugbug|???" * | grep -vP "TODO:d{4}-d{2}-d{2}:.{3,}:.{10,}"
-  ```
-
 ## Live template for IntelliJ IDEA
 
 To create a live template for the todo comments, please perform the following steps:
@@ -66,6 +52,8 @@ To create a live template for the todo comments, please perform the following st
  3. Put this text for the template: `$LINE_COMMENT$ TODO:$DATE$:$NAME$: $END$`
 
  4. Press on the "Edit Variables" button.
+
+
 
  5. For the `$LINE_COMMENT$` variable: 
 
@@ -87,5 +75,22 @@ To create a live template for the todo comments, please perform the following st
 
    * Check "Skip if defined"
 
+---
 
+## Bonus track: `grep` commands related to TODO comments
+
+ * Sorting all TODOs by date: 
+   ```bash
+   grep -R TODO: * | sort
+   ```
+
+ * Building a list of TODO owners:
+  ```bash
+  grep -oRE "TODO:[^:]+:([^:]+)" * | sed -e "s/^.*://" | sort | uniq -c
+  ```
+
+ * This grep command will catch most ill-formed TODOs: 
+  ```bash
+  grep -iRE "todo|fixme|bugbug|???" * | grep -vP "TODO:d{4}-d{2}-d{2}:.{3,}:.{10,}"
+  ```
 
