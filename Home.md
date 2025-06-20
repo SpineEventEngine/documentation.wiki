@@ -16,8 +16,8 @@ This wiki space provides some information which you may find useful when contrib
 * [[Testing|Testing]]
 * [[Publishing|Publishing]]
 * [[Build artifacts|Build-Artifacts]]
-* [[Documentation conventions][Documentation-conventions]]
 * [[Using Gradle|Using-Gradle]]
+* [[Documentation conventions|Documentation-conventions]]
 
 ### v1.9.x documentation
 * [[Validating Builders|Validating-Builders]]
