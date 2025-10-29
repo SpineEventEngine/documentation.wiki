@@ -1,6 +1,6 @@
 ## Production and tool artifacts
 
-As Spine is an SDK, its subproject may offer two kinds of the artifacts:
+As Spine is an SDK, its subproject may offer the following kinds of the artifacts:
 
  * **Production code** — the API which is used by end users.
    
