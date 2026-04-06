@@ -17,7 +17,8 @@ As Spine is an SDK, its subproject may offer the following kinds of the artifact
    >
    > This is the "production" code for writing tests which is going to be used as a `testImplementation` or `testFixturesImplementation` dependency in end user tests.
 
-   For example, the Spine Logging Library offers the Testlib artifact which helps in testing logging in the Production code. As such, this is also a tools artifact.
+For example, the Spine Logging Library offers the Logging TestLib artifact which helps in testing logging in the Production code.
+As such, this is also a tools artifact.
 
 ## The rules of dependencies
 
@@ -32,7 +33,7 @@ Testing utilities are used by other test fixtures or tests.
 
 In order to highlight this separation, we have the following conventions:
 
- * **Production codey** goes as a sub-package under `io.spine`.
+ * **Production code** goes as a sub-package under `io.spine`.
    
    For example, the User Management Library would have the package `io.spine.users`.
 
@@ -40,7 +41,7 @@ In order to highlight this separation, we have the following conventions:
    
    For example, the Spine Compiler goes under the package `io.spine.tools.compiler`.
 
- * **Testing utilities** goes under the `io.spine.testing` package.
+ * **Testing utilities** go under the `io.spine.testing` package.
    
    For example, the Logging Testlib code goes under `io.spine.testing.logging`.
 
@@ -49,10 +50,13 @@ In order to highlight this separation, we have the following conventions:
 
  * **Production artifacts** go under the group `io.spine` and must have the `spine-` prefix in the artifact name. 
    
+   The prefix will allow to identify Spine-related artifacts along with other JARs provided by an application.
    For example, the Spine Logging library would have the this Maven coordinates: `io.spine:spine-logging:2.0.1`. 
 
  * **Tool artifacts** go under the `io.spine.tools` group and do NOT have the `spine-` prefix in the artifact name.
-
+   
+   Here we don't need a prefix because tools will be used via Gradle cache of dependencies and 
+   the Maven group provides sufficient namespace.
    For example, the Spine Compiler artifact has the following Maven coordinates: `io.spine.tools:compiler:2.2.5`.
 
  * **Testing utilities** go under the `io.spine.tools` group because they are part of the development cycle.
