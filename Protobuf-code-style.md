@@ -71,24 +71,7 @@ message TwoParaExample {
 
 ## Nested types declaration
 
-To improve readability, please declare a nested type right after the field declaration:
-
-````java
-message SearchResponse {
-
-  // Field declaration goes first. 
-  repeated Result results = 1;
-
-  // Nested type is declared after the field of its type.
-  message Result {
-      string url = 1;
-      string title = 2;
-      repeated string snippet = 3;
-  }
-}
-````
-
-In case there are several nested-typed fields, the nested type itself is declared after the first field occurrence.
+To improve readability, please declare nested types at the end of the enclosing message type after all field declarations.
 
 ## Code in Prototobuf documentation and GitHub comments
 Please use \` \` quotes (as in Markdown) to mark code names in Protobuf documentation and GitHub comments.
