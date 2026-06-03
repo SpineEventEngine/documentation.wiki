@@ -22,7 +22,7 @@ A proto file header should follow the layout below:
 //
 syntax = "proto3";
 
-option (type_url_prefix) = "type.spine3.org";
+option (type_url_prefix) = "type.spine.io";
 option java_package = "io.spine.[package]";
 option java_outer_classname = "[Outer Class Name]";
 option java_multiple_files = true;
